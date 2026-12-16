@@ -2,6 +2,7 @@
 ## Title: SetKeep
 ## Author: SparkForge LLC
 ## X-Website: https://github.com/SparkForgeLLC/SetKeep
+## X-Curse-Project-ID: 1878950
 ## Version: 0.4.0
 ## SavedVariablesPerCharacter: SetKeepLocks, SetKeepOptions
 ## OptionalDeps: Baganator, BagBrother, Bagnon
