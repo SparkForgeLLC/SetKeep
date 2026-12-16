@@ -1,10 +1,24 @@
-<img align="right" src="assets/SetKeep-icon-256.webp" width="96" alt="SetKeep shield">
+![SetKeep • Sell your loot. Keep your gear.](assets/SetKeep-3D-Banner.webp)
+
+<img align="right" src="assets/SetKeep-3D-256.webp" width="72" alt="Gold lock on a teal shield">
 
 # SetKeep
 
-**0.4.0 alpha · WoW Forever**
+**0.4.0 alpha · WoW Forever · Interface 16001**
 
-SetKeep marks gear saved in Equipment Manager and items you lock yourself. It intercepts direct vendor clicks on marked bag slots. WoW Forever interface 16001.
+SetKeep marks saved equipment and manually locked items with a gold padlock. At a vendor, a red **KEEP** strip blocks ordinary clicks on those slots. You can still repair your gear.
+
+[CurseForge](https://www.curseforge.com/wow/addons/setkeep) · [Install](#install) · [Controls](#controls) · [Coverage](#coverage)
+
+## In game
+
+Select an image to see the original in-game view.
+
+| Find your saved gear | Check the equipment set |
+| --- | --- |
+| [![Gold locks mark protected bag items. Alt-left-click toggles a manual lock.](assets/01-Bag-Locks.webp)](assets/screenshots/SetKeep-Bag-Locks.webp) | [![Item tooltips compare equipped TANK shoulders with protected HEAL shoulders.](assets/02-Tooltip.webp)](assets/screenshots/SetKeep-Tooltip.webp) |
+| **Block accidental sales** | **Sell a spare** |
+| [![Red KEEP strips block vendor clicks. The amber SELL slot is temporarily unlocked.](assets/03-Vendor.webp)](assets/screenshots/SetKeep-Vendor.webp) | [![The Allow sale dialog gives you six seconds to right-click the amber SELL slot.](assets/04-Confirm-Sale.webp)](assets/screenshots/SetKeep-Confirm-Sale.webp) |
 
 ## Install
 
@@ -23,7 +37,7 @@ Blizzard bags are the primary interface. Live backpack support for Bagnon and Ba
 
 Equipped items, cursor drops, macros, bulk selling and automatic selling can bypass the guard. The spell guard can also block beneficial enchants. Change it in SetKeep settings.
 
-[CurseForge](https://www.curseforge.com/wow/addons/setkeep) | [Testing checklist](TESTING.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/SparkForgeLLC/SetKeep/issues/new/choose)
+[Testing checklist](TESTING.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/SparkForgeLLC/SetKeep/issues/new/choose)
 
 ## Development
 
