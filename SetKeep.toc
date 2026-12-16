@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: SetKeep
+## Author: SparkForge LLC
+## X-Website: https://github.com/SparkForgeLLC/SetKeep
+## Version: 0.4.0
+## SavedVariablesPerCharacter: SetKeepLocks, SetKeepOptions
+## OptionalDeps: Baganator, BagBrother, Bagnon
+## Notes: Marks saved and manually protected items in Blizzard bags, with experimental Baganator and Bagnon support. Type /setkeep for controls.
+SetKeep.lua

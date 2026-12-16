@@ -1,0 +1,11 @@
+package-as: SetKeep
+ignore:
+  - .github
+  - README.md
+  - CURSEFORGE.md
+  - TESTING.md
+  - tests
+  - assets
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
