@@ -16,9 +16,9 @@ Select a card for a closer look. The tooltip and vendor views are in-game screen
 
 | Find your saved gear | Check the equipment set |
 | --- | --- |
-| [![Gold locks mark protected bag items. Alt-left-click toggles a manual lock.](assets/01-Bag-Locks.webp)](assets/SetKeep-Lock-Guide.webp) | [![Item tooltips compare equipped TANK shoulders with protected HEAL shoulders.](assets/02-Tooltip.webp)](assets/screenshots/SetKeep-Tooltip.webp) |
+| [![Gold locks mark protected bag items. Alt-left-click toggles a manual lock.](assets/01-Gold-Lock-Illustration.webp)](assets/SetKeep-Lock-Guide.webp) | [![Item tooltips compare equipped TANK shoulders with protected HEAL shoulders.](assets/02-Tooltip.webp)](assets/screenshots/SetKeep-Tooltip.webp) |
 | **Block accidental sales** | **Sell a spare** |
-| [![Red KEEP strips block vendor clicks. The amber SELL slot is temporarily unlocked.](assets/03-Vendor.webp)](assets/screenshots/SetKeep-Vendor.webp) | [![After choosing Allow sale, right-click the amber SELL slot within six seconds.](assets/04-Confirm-Sale.webp)](assets/SetKeep-Sale-Guide.webp) |
+| [![Red KEEP strips block vendor clicks. The amber SELL slot is temporarily unlocked.](assets/03-Vendor.webp)](assets/screenshots/SetKeep-Vendor.webp) | [![After choosing Allow sale, right-click the amber SELL slot within six seconds.](assets/04-Sale-Timer-Illustration.webp)](assets/SetKeep-Sale-Guide.webp) |
 
 ## Install
 

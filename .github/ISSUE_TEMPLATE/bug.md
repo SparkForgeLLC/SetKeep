@@ -8,3 +8,5 @@ about: Report a reproducible SetKeep issue
 - Steps, expected result and actual result
 - /setkeep output with bags open
 - First Lua error and screenshot, if available
+
+Before posting, remove player and guild names from screenshots and logs. Check chat, tooltips, and text visible behind dialogs.
